@@ -1,0 +1,5 @@
+Sample	Filename	File type	Encoding	Total Sequences	Total Bases	Sequence length	Mean Length	Median Length	%GC	total_deduplicated_percentage	avg_sequence_length	median_sequence_length	basic_statistics	per_base_sequence_quality	per_sequence_quality_scores	per_base_sequence_content	per_sequence_gc_content	per_base_n_content	sequence_length_distribution	sequence_duplication_levels	overrepresented_sequences	adapter_content
+sample1_R1	sample1_R1.fastq	Conventional base calls	Sanger / Illumina 1.9	10.0	1 kbp	100.0	100.0	100.0	52.0	100.0	100.0	100	pass	pass	pass	fail	fail	pass	pass	pass	fail	pass
+sample1_R2	sample1_R2.fastq	Conventional base calls	Sanger / Illumina 1.9	10.0	1 kbp	100.0	100.0	100.0	50.0	100.0	100.0	100	pass	pass	pass	fail	fail	pass	pass	pass	fail	pass
+sample2_R1	sample2_R1.fastq	Conventional base calls	Sanger / Illumina 1.9	10.0	1 kbp	100.0	100.0	100.0	51.0	100.0	100.0	100	pass	pass	pass	fail	fail	pass	pass	pass	fail	pass
+sample2_R2	sample2_R2.fastq	Conventional base calls	Sanger / Illumina 1.9	10.0	1 kbp	100.0	100.0	100.0	50.0	100.0	100.0	100	pass	pass	pass	fail	fail	pass	pass	pass	fail	pass

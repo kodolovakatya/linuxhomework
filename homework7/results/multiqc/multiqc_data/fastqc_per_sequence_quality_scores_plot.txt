@@ -1,0 +1,5 @@
+Sample	0
+sample1_R1	(40.0, 10.0)
+sample1_R2	(40.0, 10.0)
+sample2_R1	(40.0, 10.0)
+sample2_R2	(40.0, 10.0)
