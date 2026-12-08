@@ -1,0 +1,5 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	sample1_R1	/home/kodol0va/linux_hw/homework7/work/ad/ca0e19496ad7ec149a17864e6779bc/sample1_fastqc/sample1_R1_fastqc.zip
+FastQC	all_sections	sample1_R2	/home/kodol0va/linux_hw/homework7/work/ad/ca0e19496ad7ec149a17864e6779bc/sample1_fastqc/sample1_R2_fastqc.zip
+FastQC	all_sections	sample2_R1	/home/kodol0va/linux_hw/homework7/work/ad/ca0e19496ad7ec149a17864e6779bc/sample2_fastqc/sample2_R1_fastqc.zip
+FastQC	all_sections	sample2_R2	/home/kodol0va/linux_hw/homework7/work/ad/ca0e19496ad7ec149a17864e6779bc/sample2_fastqc/sample2_R2_fastqc.zip

@@ -1,0 +1,5 @@
+Sample	Unique Reads	Duplicate Reads
+sample1_R1	10.0	0.0
+sample1_R2	10.0	0.0
+sample2_R1	10.0	0.0
+sample2_R2	10.0	0.0
