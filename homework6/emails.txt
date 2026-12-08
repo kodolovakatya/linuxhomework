@@ -1,0 +1,7 @@
+student@mail.ru
+anna@yandex.ru
+john@gmail.com
+test@example.com
+ivan@почта.рф
+user@example.org
+
